@@ -1,0 +1,53 @@
+{
+  "start": "2026-09-01",
+  "duration": 56,
+  "lotCount": 30,
+  "minQty": 70,
+  "maxQty": 140,
+  "minLife": 7,
+  "maxLife": 38,
+  "demand": 7,
+  "arrivalEvery": 4,
+  "dispatchEvery": 1,
+  "countA": 14,
+  "countB": 7,
+  "errorA": 0.25,
+  "errorB": 0.03,
+  "seed": 2026,
+  "window": 7,
+  "preventivo": 30,
+  "advertencia": 15,
+  "critico": 7,
+  "products": [
+    {
+      "id": "LEC",
+      "name": "Leche entera",
+      "category": "Lácteos",
+      "cost": 4.2
+    },
+    {
+      "id": "YOG",
+      "name": "Yogur natural",
+      "category": "Lácteos",
+      "cost": 3.5
+    },
+    {
+      "id": "QUE",
+      "name": "Queso fresco",
+      "category": "Lácteos",
+      "cost": 8.5
+    },
+    {
+      "id": "JAM",
+      "name": "Jamón",
+      "category": "Carnes y embutidos",
+      "cost": 9
+    },
+    {
+      "id": "MAN",
+      "name": "Manzanas",
+      "category": "Frutas y verduras",
+      "cost": 2
+    }
+  ]
+}

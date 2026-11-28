@@ -1,0 +1,13 @@
+Campo | Descripción
+lote | Código del registro por escenario
+id_emparejamiento | Código común de cada lote de referencia
+etapa | 1 FIFO, 2 FEFO
+producto, categoria | Datos nominales
+fecha_ingreso, fecha_vencimiento | ISO AAAA-MM-DD
+cantidad_inicial, stock_fisico, stock_registrado | Unidades
+unidades_despachadas, unidades_vencidas | Unidades acumuladas
+costo_unitario, perdida_soles | Soles
+exactitud_pct | Exactitud final antes de conciliación; ambos stocks cero=100; físico cero y registro positivo=0
+merma_pct | Unidades vencidas / cantidad inicial * 100
+*_pre, *_post | Indicador por escenario en archivo ancho
+d_* | Post menos pre
